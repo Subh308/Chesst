@@ -1,0 +1,13 @@
+{
+  "name": "knightarena",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": ["web"],
+  "scripts": {
+    "dev": "npm --workspace web run dev",
+    "build": "npm --workspace web run build",
+    "preview": "npm --workspace web run preview",
+    "api": "cd api && go run .",
+    "test:api": "cd api && go test ./..."
+  }
+}
